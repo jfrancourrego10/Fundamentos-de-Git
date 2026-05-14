@@ -51,3 +51,5 @@ Eliminar un archivo
 
 ### git push origin nombreRama
 subir los cambios de los commits al repositorio de Github
+
+### git diff
